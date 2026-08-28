@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-read",
+  "name": "Read artifact",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "读取或列出产物库中的工件。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling"]
+}

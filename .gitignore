@@ -1,0 +1,16 @@
+# deps / build outputs
+node_modules/
+out/
+dist/
+
+# release build artifacts（仅保留 curated 终版包；忽略解包应用与重复构建产物）
+release/win-unpacked/
+release/builder-debug.yml
+release/OpenMizar-0.1.0-Preview.zip
+release/OpenMizar-0.1.0-portable.exe
+release/OpenMizar-0.1.0-final/source/
+
+# dev / local
+shots/
+*.log
+.DS_Store

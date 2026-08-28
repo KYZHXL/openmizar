@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-office",
+  "name": "Office documents",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "真实读写/创建/编辑 Word/Excel/PPT/PDF 办公文档。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling"]
+}

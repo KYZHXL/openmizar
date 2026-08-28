@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/agent-planner",
+  "name": "TaskPlanner",
+  "version": "0.1.0",
+  "category": "agent",
+  "description": "任务拆解：把目标拆成结构化计划（agents + 带依赖任务图）。真模型或规则化启发式。",
+  "entry": "index.ts",
+  "agent": { "loop": "planner", "default": false }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/agent-multi",
+  "name": "MultiAgentDispatch",
+  "version": "0.1.0",
+  "category": "agent",
+  "description": "多智能体调度 loop（stub）：证明注册表可装载第二个 agent 插件，正式并行调度器待实现。",
+  "entry": "index.ts",
+  "agent": { "loop": "multi", "default": false }
+}

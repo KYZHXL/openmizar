@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-shell",
+  "name": "Whitelisted shell",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "在白名单内执行一条命令，流式输出到日志。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling"]
+}

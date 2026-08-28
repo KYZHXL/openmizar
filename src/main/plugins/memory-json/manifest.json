@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/memory-json",
+  "name": "JSON memory",
+  "version": "0.1.0",
+  "category": "memory",
+  "description": "内存 + JSON 文件持久化的记忆后端。",
+  "entry": "index.ts",
+  "capabilities": ["memory"]
+}

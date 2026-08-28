@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-skill",
+  "name": "Skill tools",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "把业界 Agent Skills（SKILL.md）作为规程供智能体取用。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling"]
+}

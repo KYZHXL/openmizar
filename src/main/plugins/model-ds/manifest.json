@@ -1,0 +1,10 @@
+{
+  "id": "@openmizar/model-ds",
+  "name": "DeepSeek Model",
+  "version": "0.1.0",
+  "category": "model",
+  "description": "DeepSeek OpenAI 兼容真实模型，需配 OPENMIZAR_DS_API_KEY。",
+  "entry": "index.ts",
+  "capabilities": ["streaming", "function-calling"],
+  "model": { "baseURL": "https://api.deepseek.com/v1", "defaultModel": "deepseek-chat", "needsKey": true }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-agent-designer",
+  "name": "Agent designer",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "主控自设计子智能体的插件：产 AgentSpec 并即时扩编舰队。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling", "agent-design"]
+}

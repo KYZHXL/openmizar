@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-write",
+  "name": "Write artifact",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "把工件写入产物库。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling"]
+}

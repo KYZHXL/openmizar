@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-knowledge",
+  "name": "Knowledge search",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "在知识库中检索文档，供智能体调用。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling"]
+}

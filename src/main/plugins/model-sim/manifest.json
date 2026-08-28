@@ -1,0 +1,10 @@
+{
+  "id": "@openmizar/model-sim",
+  "name": "Simulation Model",
+  "version": "0.1.0",
+  "category": "model",
+  "description": "离线仿真模型：无需 API key，脚本化 token / 工具调用序列，端到端可跑。",
+  "entry": "index.ts",
+  "capabilities": ["streaming", "function-calling"],
+  "model": { "needsKey": false }
+}

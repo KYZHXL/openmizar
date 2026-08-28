@@ -1,0 +1,10 @@
+{
+  "id": "@openmizar/agent-single",
+  "name": "SingleAgentLoop",
+  "version": "0.1.0",
+  "category": "agent",
+  "description": "通用 OpenAI 式工具循环：模型 → 工具 → 结果 → 模型，直至产出成品。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling", "streaming", "subtask"],
+  "agent": { "loop": "single", "default": true }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "@openmizar/model-anthropic",
+  "name": "Anthropic Claude",
+  "version": "0.1.0",
+  "category": "model",
+  "description": "Anthropic Claude 原生 Messages API，需配 OPENMIZAR_ANTHROPIC_API_KEY。",
+  "entry": "index.ts",
+  "capabilities": ["streaming", "function-calling"],
+  "model": { "baseURL": "https://api.anthropic.com", "defaultModel": "claude-sonnet-4-20250514", "needsKey": true }
+}

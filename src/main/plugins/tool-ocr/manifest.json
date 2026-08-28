@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-ocr",
+  "name": "OCR (Tesseract)",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "多语言文字识别（tesseract.js），支持 chi_sim+eng。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling"]
+}

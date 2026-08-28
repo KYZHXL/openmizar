@@ -1,0 +1,9 @@
+{
+  "id": "@openmizar/tool-plugin-sdk",
+  "name": "Plugin SDK",
+  "version": "0.1.0",
+  "category": "tool",
+  "description": "编写并安装新插件，让工作台自己改装自己。",
+  "entry": "index.ts",
+  "capabilities": ["function-calling"]
+}
